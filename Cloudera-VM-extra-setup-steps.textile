@@ -1,0 +1,15 @@
+sudo su
+
+Download required Java and install using following command
+rpm -ivh jre-8u171-linux-x64.rpm
+
+[root@quickstart Downloads]# java -version
+java version "1.8.0_171"
+
+
+[root@quickstart cloudera]# vi ~/.profile
+
+[root@quickstart cloudera]# echo $PATH
+/usr/bin:/bin:/usr/sbin:/sbin:/root/home/cloudera/scala/bin
+
+[root@quickstart cloudera]# source ~/.profile
