@@ -1,1 +1,4 @@
-check profile, make sure the scala is in path
+check profile, make sure scala is in path
+
+[cloudera@quickstart ~]$ cat .profile
+export PATH=$PATH:~/scala/bin
