@@ -12,4 +12,7 @@ java version "1.8.0_171"
 [root@quickstart cloudera]# echo $PATH
 /usr/bin:/bin:/usr/sbin:/sbin:/root/home/cloudera/scala/bin
 
+cat .profile
+
 [root@quickstart cloudera]# source ~/.profile
+
