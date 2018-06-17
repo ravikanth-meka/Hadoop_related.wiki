@@ -1,3 +1,6 @@
+Scala Java Samples (from edureka) - https://github.com/prithvirajbose/scala-dev
+
+
 check profile, make sure scala is in path
 
 [cloudera@quickstart ~ ]$  cat .profile <br>
