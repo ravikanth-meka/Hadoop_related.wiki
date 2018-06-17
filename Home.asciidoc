@@ -1,1 +1,4 @@
 Welcome to the Hadoop_related wiki!
+
+
+Kafka (Java) Sample - https://github.com/highfei2011/spark-dev/blob/587cb306aca50b5b6754e297296c0ca8149382b4/src/test/scala/TestKafka.scala
